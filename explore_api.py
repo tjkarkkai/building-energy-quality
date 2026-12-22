@@ -9,3 +9,4 @@ print(data[364])
 first_reading = data[0]
 print(first_reading["value"])
 print(first_reading["unit"])
+print(first_reading["timestamp"])
