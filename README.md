@@ -9,9 +9,8 @@ Energy data quality checks for buildings from the Helsinki open data API using S
 
 ## Questions
 
-1. Can the data pipeline be run repeatedly and be extended to new buildings?
-2. Are there issues in the quality of the data and can they be detected automatically?
-3. How much does the electricity usage drop when the building is presumably not in use?
+1. Are there issues in the quality of the data?
+2. How much does the electricity usage drop when the building is presumably not in use?
 
 ## Next steps 
 
@@ -24,5 +23,5 @@ Energy data quality checks for buildings from the Helsinki open data API using S
 
 ## Use of AI
 
-I used Claude (Sonnet 5.5 and 5.6, Opus 5.5 and 5.6) as a teacher in this project. AI helped me plan this project and explained new concepts to me with examples along with giving feedback on my code, syntax and readability. I wrote the code myself
+I used Claude (Sonnet 5.5/5.6, Opus 5.5/5.6) as a teacher in this project. AI helped me plan this project and explained new concepts to me with examples along with giving feedback on my code, syntax and readability. I wrote the code myself
 and can explain how it works.
