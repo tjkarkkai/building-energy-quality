@@ -10,5 +10,8 @@ def fetch_url(url):
 url_response = fetch_url(data_url)
 if url_response.status_code == 200:
     print("fetch successful")
+    with open("haaga_2025_usage.json", "w", encoding="utf-8") as file:
+        file.write(url_response.text)
 else:
     print(url_response.status_code, "fetch failed")
+
