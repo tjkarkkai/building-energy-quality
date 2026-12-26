@@ -12,16 +12,17 @@ Energy data quality checks for buildings from the Helsinki open data API using S
 1. Are there issues in the quality of the data?
 2. How much does the electricity usage drop when the building is presumably not in use?
 
-## Next steps 
-
-- Create a proper script for automated extraction.
-
 ## Notes on data
 
 - Data from different buildings is not directly comparable due to presumed difference in size. 
 - For example, the Haaga school readings also seem to include a daycare.
+- A building is assumed to be not in use during weekends, major holidays and seasonal breaks such as summer, Christmas, and fall breaks.
+
+## Next steps 
+
+- Transfer the data into a SQL database to assess the quality of the data.
+
 
 ## Use of AI
 
-I used Claude (Sonnet 5.5/5.6, Opus 5.5/5.6) as a teacher in this project. AI helped me plan this project and explained new concepts to me with examples along with giving feedback on my code, syntax and readability. I wrote the code myself
-and can explain how it works.
+I used Claude (Sonnet 5.5/5.6, Opus 5.5/5.6) as a teacher in this project. AI helped me plan this project and explained new concepts to me with examples along with giving feedback on my code, syntax and readability. I wrote the code myself and can explain how it works.
