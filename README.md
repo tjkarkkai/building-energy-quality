@@ -43,7 +43,7 @@ A successful run creates a .json file where the fetched data is saved to and sho
 
 ## Data source
 
-Energy consumption data of city of Helsinki’s utility and service properties. The maintainer of the dataset is Helsingin kaupunkiympäristön toimiala / Rakennetun omaisuuden hallinta. The dataset has been downloaded from Helsinki Region Infoshare service on 26.12.2026 under the license Creative Commons Attribution 4.0. 
+[Energy consumption data of city of Helsinki’s utility and service properties.](https://hri.fi/data/en_GB/dataset/helsingin-kaupungin-palvelukiinteistojen-energiankulutustietoja) The maintainer of the dataset is Helsingin kaupunkiympäristön toimiala / Rakennetun omaisuuden hallinta. The dataset has been downloaded from [Helsinki Region Infoshare](https://hri.fi) service on 26.12.2026 under the license [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 ## Use of AI
 
