@@ -1,4 +1,6 @@
-# Retrieves the data from url and prints status code, and different values as a test
+# Retrieves the data from url and prints a status code and different values as a test
+# Main purpose for this script was to learn the fundamentals before beginning
+# the main project
 
 import requests
 
