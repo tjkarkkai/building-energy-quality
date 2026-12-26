@@ -7,14 +7,15 @@ def fetch_url(url):
     response = requests.get(url, timeout=30)
     return response
     
-
-url_response = fetch_url(data_url)
-if url_response.status_code == 200:
-    print("fetch successful")
-    with open("haaga_2025_usage.json", "w", encoding="utf-8") as file:
-        file.write(url_response.text)
-    data = url_response.json()
-    print("Rows:", len(data))
-else:
-    print(url_response.status_code, "fetch failed")
-
+try:
+    url_response = fetch_url(data_url)
+    if url_response.status_code == 200:
+        print("fetch successful")
+        with open("haaga_2025_usage.json", "w", encoding="utf-8") as file:
+            file.write(url_response.text)
+        data = url_response.json()
+        print("Rows:", len(data))
+    else:
+        print(url_response.status_code, "fetch failed")
+except requests.exceptions.RequestException as error:
+    print("Error", error)
