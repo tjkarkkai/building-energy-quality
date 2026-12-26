@@ -18,10 +18,28 @@ Energy data quality checks for buildings from the Helsinki open data API using S
 - For example, the Haaga school readings also seem to include a daycare.
 - A building is assumed to be not in use during weekends, major holidays and seasonal breaks such as summer, Christmas, and fall breaks.
 
+## How to run the script
+
+1. Download the project and move into the folder
+```
+git clone https://github.com/tjkarkkai/building-energy-quality.git
+
+cd building-energy-quality
+```
+
+2. Install "requests" library
+```
+pip install requests
+```
+3. Run the script (replace "py" with "python3" on Mac)
+```
+py fetch_energy_usage_data.py
+```
+A successful run creates a .json file where the fetched data is saved to and shows "fetch successful" and "Rows: 365" lines in the terminal.
+
 ## Next steps 
 
 - Transfer the data into a SQL database to assess the quality of the data.
-
 
 ## Use of AI
 
