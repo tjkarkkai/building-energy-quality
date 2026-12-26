@@ -41,6 +41,10 @@ A successful run creates a .json file where the fetched data is saved to and sho
 
 - Transfer the data into a SQL database to assess the quality of the data.
 
+## Data source
+
+Energy consumption data of city of Helsinki’s utility and service properties. The maintainer of the dataset is Helsingin kaupunkiympäristön toimiala / Rakennetun omaisuuden hallinta. The dataset has been downloaded from Helsinki Region Infoshare service on 26.12.2026 under the license Creative Commons Attribution 4.0. 
+
 ## Use of AI
 
 I used Claude (Sonnet 5.5/5.6, Opus 5.5/5.6) as a teacher in this project. AI helped me plan this project and explained new concepts to me with examples along with giving feedback on my code, syntax and readability. I wrote the code myself and can explain how it works.
