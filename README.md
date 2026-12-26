@@ -35,7 +35,7 @@ pip install requests
 ```
 py fetch_energy_usage_data.py
 ```
-A successful run creates a .json file where the fetched data is saved to and shows "fetch successful" and "Rows: 365" lines in the terminal.
+A successful run creates a .json file where the fetched data is saved to and shows "fetch successful", "Rows OK, 365 rows of 365".
 
 ## Next steps 
 
