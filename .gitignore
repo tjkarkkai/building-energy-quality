@@ -224,3 +224,6 @@ __marimo__/
 
 # Raw data
 haaga_2025_usage.json
+
+# Database
+energy_usage.db
