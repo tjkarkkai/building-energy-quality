@@ -1,3 +1,4 @@
+# Creates a table in the database
 import json
 import sqlite3
 

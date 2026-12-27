@@ -4,7 +4,8 @@ Energy data quality checks for buildings from the Helsinki open data API using S
 ## Project goals
 
 - Build a data pipeline that can run repeatedly and is expandable to new buildings.
-- Build a script that can automatically detect issues in the data.
+- Build detections and alerts in the script in case an error occurs during the ELT pipeline. 
+- Build a script that can automatically detect issues in the data such as anomalies or null values.
 - Learn Python along the way.
 
 ## Questions
