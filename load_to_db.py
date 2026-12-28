@@ -1,4 +1,4 @@
-# Creates a table in the database
+# Creates a table in the database and loads the data into the database.
 import json
 import sqlite3
 
@@ -14,13 +14,14 @@ connection.execute("""
         reporting_group TEXT,
         location_name TEXT,
         measurement_value REAL,
-        measurement_unit TEXT
+        measurement_unit TEXT,
+        UNIQUE (measuring_time, location_name, reporting_group)
     );
 """)
 
 for reading in usage_data:
     connection.execute("""
-    INSERT INTO usage_data (measuring_time, reporting_group, location_name, measurement_value, measurement_unit)
+    INSERT OR REPLACE INTO usage_data (measuring_time, reporting_group, location_name, measurement_value, measurement_unit)
     VALUES (?, ?, ?, ?, ?);
     """, (reading["timestamp"], reading["reportingGroup"], reading["locationName"], reading["value"], reading["unit"]))
 connection.commit()
