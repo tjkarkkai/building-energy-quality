@@ -1,5 +1,5 @@
 # building-energy-quality
-Energy data quality checks for buildings from the Helsinki open data API using SQL and Python.
+Energy data quality checks for buildings from the Helsinki open data API using Python and SQL.
 
 ## Project goals
 
@@ -15,32 +15,53 @@ Energy data quality checks for buildings from the Helsinki open data API using S
 
 ## Notes on data
 
-- Data from different buildings is not directly comparable due to presumed difference in size. 
-- For example, the Haaga school readings also seem to include a daycare.
-- A building is assumed to be not in use during weekends, major holidays and seasonal breaks such as summer, Christmas, and fall breaks.
+For this project I have made two assumptions:
+1. Data from different buildings is not directly comparable due to presumed difference in size and purpose. 
 
-## How to run the script
+    For example, the building "4530 Haagan peruskoulu/Päiväkoti Haagan eskarit" serves simultaneously as a school and a daycare.
 
-1. Download the project and move into the folder
+2. A building is assumed to be not in use during weekends, major holidays and seasonal breaks such as summer, Christmas, and fall breaks.
+
+
+
+## How to run the scripts
+
+### 1. Download the project and move into the folder
 ```
 git clone https://github.com/tjkarkkai/building-energy-quality.git
 
 cd building-energy-quality
 ```
-
-2. Install "requests" library
+### 2. Install "requests" library
 ```
 pip install requests
 ```
-3. Run the script (replace "py" with "python3" on Mac)
+### 3. Run the first script 
+#### Windows
 ```
 py fetch_energy_usage_data.py
 ```
-A successful run creates a .json file where the fetched data is saved to and shows "fetch successful", "Rows OK, 365 rows of 365".
+#### Mac/Linux
+```
+python3 fetch_energy_usage_data.py
+```
+### 4. Run the second script
+#### Windows
+```
+py load_to_db.py
+```
+#### Mac/Linux
+```
+python3 load_to_db.py
+```
+### Successful run
+ A successful run of fetch_energy_usage_data.py creates a .json file where the fetched data is saved to. Terminal shows: "fetch successful", "Rows OK, 365 rows of 365". 
+
+ A successful run of load_to_db.py creates a .db file and loads the data from the created .json file into the database. Terminal shows: "Rows in data: 365, Load successful, Rows in table: 365"
 
 ## Next steps 
 
-- Transfer the data into a SQL database to assess the quality of the data.
+- Build a script that detects issues in the data that is in the database.
 
 ## Data source
 
