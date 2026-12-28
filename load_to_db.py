@@ -5,7 +5,7 @@ import sqlite3
 
 with open("haaga_2025_usage.json", "r", encoding="utf-8") as file:
     usage_data = json.load(file)
-print(len(usage_data))
+print("Rows in data:", len(usage_data))
 
 connection = sqlite3.connect("energy_usage.db")
 connection.execute("""
@@ -25,4 +25,6 @@ for reading in usage_data:
     VALUES (?, ?, ?, ?, ?);
     """, (reading["timestamp"], reading["reportingGroup"], reading["locationName"], reading["value"], reading["unit"]))
 connection.commit()
+result = connection.execute("SELECT COUNT(*) FROM usage_data;").fetchone()
+print("Load successful, Rows in table:", result[0])
 connection.close()
