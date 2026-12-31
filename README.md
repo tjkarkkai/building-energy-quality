@@ -1,5 +1,5 @@
-# building-energy-quality
-Energy data quality checks for buildings from the Helsinki open data API using Python and SQL.
+# energy-data-pipeline
+Data pipeline and quality checks for energy usage data from the Helsinki open data API using Python and SQL.
 
 ## Project goals
 
@@ -28,9 +28,9 @@ For this project I have made two assumptions:
 
 ### 1. Download the project and move into the folder
 ```
-git clone https://github.com/tjkarkkai/building-energy-quality.git
+git clone https://github.com/tjkarkkai/energy-data-pipeline.git
 
-cd building-energy-quality
+cd energy-data-pipeline
 ```
 ### 2. Install "requests" library
 ```
